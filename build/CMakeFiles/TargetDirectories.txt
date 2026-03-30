@@ -1,3 +1,0 @@
-/mnt/d/Feedback_Driven_Self-Optimizing_Compiler-main/build/CMakeFiles/compiler.dir
-/mnt/d/Feedback_Driven_Self-Optimizing_Compiler-main/build/CMakeFiles/edit_cache.dir
-/mnt/d/Feedback_Driven_Self-Optimizing_Compiler-main/build/CMakeFiles/rebuild_cache.dir

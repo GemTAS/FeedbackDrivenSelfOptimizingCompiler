@@ -1,0 +1,6 @@
+build/
+*.exe
+output.c
+profile.txt
+cmake_out.txt
+test_out.txt
